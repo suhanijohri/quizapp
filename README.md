@@ -1,6 +1,4 @@
-# quizapp
-
-A new Flutter project.
+Quizzo is a mobile based application that allows students to take and make quizzes and getting real-time scores and analysis of correct and incorrect questions. 
 
 ## Getting Started
 
